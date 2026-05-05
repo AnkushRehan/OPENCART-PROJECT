@@ -1,0 +1,32 @@
+1.first install the xamp and run appache and MySQL .. 
+
+2.wirte -> http://localhost//phpmyadmin
+
+3.after this ..create a data base named as - opencart 
+
+4. Open the site   http://localhost/opencart/  and Click on upload
+
+5.Navigate to http://localhost/opencart/upload/install/index.php
+
+6.click continue button
+
+7.If you are getting above error  GD is off then you have to do below steps. 
+Open XAMPP Control panel, click on config button for Apache then open PHP(php.ini) 
+file 
+Add new entry in the php.ini file extension=gd 
+
+8.if zip error then do same -> open xamp -> appache config-> php.ini click on it -> ctrl+f ->search zip -> remoce (;) from extension.zip and save it 
+
+9.now continue and provide data base details .. put same name as you givin while creting the data base in MySQL 
+
+10.username-Root..
+-DATABASE= same name as you give while creating the data base 
+-password= admin
+-email = admin@gmail.com
+
+11. Go to location   C:\xampp\htdocs\opencart\upload  
+Delete install folder 
+
+12. after this click on bellow link :-
+
+->http://localhost/opencart/upload/
